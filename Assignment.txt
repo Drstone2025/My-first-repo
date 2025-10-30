@@ -1,15 +1,37 @@
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
-c = float(input("Enter third number: "))
-d = float(input("Enter fourth number: "))
+This Code simulates Loss and Profit 
 
-if a >= b and a >= c and a >= d:
-    largest = a
-elif b >= a and b >= c and b >= d:
-    largest = b
-elif c >= a and c >= b and c >= d:
-    largest = c
+cp = float(input("Enter cost price: "))
+sp = float(input("Enter selling price: "))
+
+if sp > cp:
+    print("You made a profit of", sp - cp)
+elif sp < cp:
+    print("You had a loss of", cp - sp)
 else:
-    largest = d
+    print("No profit, no loss")
 
-print("The largest number is:", largest)
+Explaination
+
+it first asks you two things:
+
+how much you bought the item for (cost price)
+
+how much you sold it for (selling price)
+
+if you sold for more than you bought → that’s a profit
+
+if you sold for less than you bought → that’s a loss
+
+if both are same → no profit, no loss
+
+Example - 
+
+you buy a shirt for ₹100
+you sell it for ₹120
+
+the code will show:
+You made a profit of 20.0
+
+Thank You!
+
+
